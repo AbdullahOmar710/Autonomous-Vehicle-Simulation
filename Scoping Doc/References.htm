@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline' data:" />
+		<title>Zotero Report</title>
+		<link rel="stylesheet" type="text/css" href="data:text/css;base64,Ym9keSB7Cgljb2xvci1zY2hlbWU6IGxpZ2h0IGRhcms7CgkvKiBUaGVzZSBzaG91bGQgYmUgdGhlIGRlZmF1bHRzLCBidXQganVzdCBpbiBjYXNlOiAqLwoJYmFja2dyb3VuZDogQ2FudmFzOwoJY29sb3I6IENhbnZhc1RleHQ7Cn0KCmEgewoJdGV4dC1kZWNvcmF0aW9uOiB1bmRlcmxpbmU7Cn0KCmJvZHkgewoJcGFkZGluZzogMDsKfQoKdWwucmVwb3J0IGxpLml0ZW0gewoJYm9yZGVyLXRvcDogNHB4IHNvbGlkICM1NTU7CglwYWRkaW5nLXRvcDogMWVtOwoJcGFkZGluZy1sZWZ0OiAxZW07CglwYWRkaW5nLXJpZ2h0OiAxZW07CgltYXJnaW4tYm90dG9tOiAyZW07Cn0KCmgxLCBoMiwgaDMsIGg0LCBoNSwgaDYgewoJZm9udC13ZWlnaHQ6IG5vcm1hbDsKfQoKaDIgewoJbWFyZ2luOiAwIDAgLjVlbTsKfQoKaDIucGFyZW50SXRlbSB7Cglmb250LXdlaWdodDogNjAwOwoJZm9udC1zaXplOiAxZW07CglwYWRkaW5nOiAwIDAgLjVlbTsKCWJvcmRlci1ib3R0b206IDFweCBzb2xpZCAjY2NjOwp9CgovKiBJZiBjb21iaW5pbmcgY2hpbGRyZW4sIGRpc3BsYXkgcGFyZW50IHNsaWdodGx5IGxhcmdlciAqLwp1bC5yZXBvcnQuY29tYmluZUNoaWxkSXRlbXMgaDIucGFyZW50SXRlbSB7Cglmb250LXNpemU6IDEuMWVtOwoJcGFkZGluZy1ib3R0b206IC43NWVtOwoJbWFyZ2luLWJvdHRvbTogLjRlbTsKfQoKaDIucGFyZW50SXRlbSAudGl0bGUgewoJZm9udC13ZWlnaHQ6IG5vcm1hbDsKfQoKaDMgewoJbWFyZ2luLWJvdHRvbTogLjZlbTsKCWZvbnQtd2VpZ2h0OiA2MDAgIWltcG9ydGFudDsKCWZvbnQtc2l6ZTogMWVtOwoJZGlzcGxheTogYmxvY2s7Cn0KCi8qIE1ldGFkYXRhIHRhYmxlICovCnRoIHsKCXZlcnRpY2FsLWFsaWduOiB0b3A7Cgl0ZXh0LWFsaWduOiByaWdodDsKCXdpZHRoOiAxNSU7Cgl3aGl0ZS1zcGFjZTogbm93cmFwOwp9Cgp0ZCB7CglwYWRkaW5nLWxlZnQ6IC41ZW07Cn0KCgp1bC5yZXBvcnQsIHVsLm5vdGVzLCB1bC50YWdzIHsKCWxpc3Qtc3R5bGU6IG5vbmU7CgltYXJnaW4tbGVmdDogMDsKCXBhZGRpbmctbGVmdDogMDsKfQoKLyogVGFncyAqLwpoMy50YWdzIHsKCWZvbnQtc2l6ZTogMS4xZW07Cn0KCnVsLnRhZ3MgewoJbGluZS1oZWlnaHQ6IDEuNzVlbTsKCWxpc3Qtc3R5bGU6IG5vbmU7Cn0KCnVsLnRhZ3MgbGkgewoJZGlzcGxheTogaW5saW5lOwp9Cgp1bC50YWdzIGxpOm5vdCg6bGFzdC1jaGlsZCk6YWZ0ZXIgewoJY29udGVudDogJywgJzsKfQoKCi8qIENoaWxkIG5vdGVzICovCmgzLm5vdGVzIHsKCWZvbnQtc2l6ZTogMS4xZW07Cn0KCnVsLm5vdGVzIHsKCW1hcmdpbi1ib3R0b206IDEuMmVtOwp9Cgp1bC5ub3RlcyA+IGxpOmZpcnN0LWNoaWxkIHAgewoJbWFyZ2luLXRvcDogMDsKfQoKdWwubm90ZXMgPiBsaSB7CglwYWRkaW5nOiAuN2VtIDA7Cn0KCnVsLm5vdGVzID4gbGk6bm90KDpsYXN0LWNoaWxkKSB7Cglib3JkZXItYm90dG9tOiAxcHggI2NjYyBzb2xpZDsKfQoKCnVsLm5vdGVzID4gbGkgcDpmaXJzdC1jaGlsZCB7CgltYXJnaW4tdG9wOiAwOwp9Cgp1bC5ub3RlcyA+IGxpIHA6bGFzdC1jaGlsZCB7CgltYXJnaW4tYm90dG9tOiAwOwp9CgovKiBBZGQgcXVvdGF0aW9uIG1hcmtzIGFyb3VuZCBibG9ja3F1b3RlICovCnVsLm5vdGVzID4gbGkgYmxvY2txdW90ZSBwOm5vdCg6ZW1wdHkpOmJlZm9yZSwKbGkubm90ZSBibG9ja3F1b3RlIHA6bm90KDplbXB0eSk6YmVmb3JlIHsKCWNvbnRlbnQ6ICfigJwnOwp9Cgp1bC5ub3RlcyA+IGxpIGJsb2NrcXVvdGUgcDpub3QoOmVtcHR5KTpsYXN0LWNoaWxkOmFmdGVyLApsaS5ub3RlIGJsb2NrcXVvdGUgcDpub3QoOmVtcHR5KTpsYXN0LWNoaWxkOmFmdGVyIHsKCWNvbnRlbnQ6ICfigJ0nOwp9CgovKiBQcmVzZXJ2ZSB3aGl0ZXNwYWNlIG9uIHBsYWludGV4dCBub3RlcyAqLwp1bC5ub3RlcyBsaSBwLnBsYWludGV4dCwgbGkubm90ZSBwLnBsYWludGV4dCwgZGl2Lm5vdGUgcC5wbGFpbnRleHQgewoJd2hpdGUtc3BhY2U6IHByZS13cmFwOwp9CgovKiBEaXNwbGF5IHRhZ3Mgd2l0aGluIGNoaWxkIG5vdGVzIGlubGluZSAqLwp1bC5ub3RlcyBoMy50YWdzIHsKCWRpc3BsYXk6IGlubGluZTsKCWZvbnQtc2l6ZTogMWVtOwp9Cgp1bC5ub3RlcyBoMy50YWdzOmFmdGVyIHsKCWNvbnRlbnQ6ICcgJzsKfQoKdWwubm90ZXMgdWwudGFncyB7CglkaXNwbGF5OiBpbmxpbmU7Cn0KCnVsLm5vdGVzIHVsLnRhZ3MgbGk6bm90KDpsYXN0LWNoaWxkKTphZnRlciB7Cgljb250ZW50OiAnLCAnOwp9CgoKLyogQ2hpbGQgYXR0YWNobWVudHMgKi8KaDMuYXR0YWNobWVudHMgewoJZm9udC1zaXplOiAxLjFlbTsKfQoKdWwuYXR0YWNobWVudHMgbGkgewoJcGFkZGluZy10b3A6IC41ZW07Cn0KCnVsLmF0dGFjaG1lbnRzIGRpdi5ub3RlIHsKCW1hcmdpbi1sZWZ0OiAyZW07Cn0KCnVsLmF0dGFjaG1lbnRzIGRpdi5ub3RlIHA6Zmlyc3QtY2hpbGQgewoJbWFyZ2luLXRvcDogLjc1ZW07Cn0KCmRpdiB0YWJsZSB7Cglib3JkZXItY29sbGFwc2U6IGNvbGxhcHNlOwp9CgpkaXYgdGFibGUgdGQsIGRpdiB0YWJsZSB0aCB7Cglib3JkZXI6IDFweCAjY2NjIHNvbGlkOwoJYm9yZGVyLWNvbGxhcHNlOiBjb2xsYXBzZTsKCXdvcmQtYnJlYWs6IGJyZWFrLWFsbDsKfQoKZGl2IHRhYmxlIHRkIHA6ZW1wdHk6OmFmdGVyLCBkaXYgdGFibGUgdGggcDplbXB0eTo6YWZ0ZXIgewoJY29udGVudDogIlwwMGEwIjsKfQoKZGl2IHRhYmxlIHRkICo6Zmlyc3QtY2hpbGQsIGRpdiB0YWJsZSB0aCAqOmZpcnN0LWNoaWxkIHsKCW1hcmdpbi10b3A6IDA7Cn0KCmRpdiB0YWJsZSB0ZCAqOmxhc3QtY2hpbGQsIGRpdiB0YWJsZSB0aCAqOmxhc3QtY2hpbGQgewoJbWFyZ2luLWJvdHRvbTogMDsKfQo="/>
+		<link rel="stylesheet" type="text/css" media="screen,projection" href="data:text/css;base64,LyogR2VuZXJpYyBzdHlsZXMgKi8KYm9keSB7Cglmb250OiA2Mi41JSBHZW9yZ2lhLCBUaW1lcywgc2VyaWY7Cgl3aWR0aDogNzgwcHg7CgltYXJnaW46IDAgYXV0bzsKfQoKaDIgewoJZm9udC1zaXplOiAxLjVlbTsKCWxpbmUtaGVpZ2h0OiAxLjVlbTsKCWZvbnQtZmFtaWx5OiBHZW9yZ2lhLCBUaW1lcywgc2VyaWY7Cn0KCnAgewoJbGluZS1oZWlnaHQ6IDEuNWVtOwp9CgphOmFueS1saW5rIHsKCWNvbG9yOiAjOTAwOwp9CgphOmhvdmVyLCBhOmFjdGl2ZSB7Cgljb2xvcjogIzc3NzsKfQoKQG1lZGlhIChwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyaykgewoJYTphbnktbGluayB7CgkJY29sb3I6ICNmMDA7Cgl9CgoJYTpob3ZlciwgYTphY3RpdmUgewoJCWNvbG9yOiAjOTk5OwoJfQp9CgoKdWwucmVwb3J0IHsKCWZvbnQtc2l6ZTogMS40ZW07Cgl3aWR0aDogNjgwcHg7CgltYXJnaW46IDAgYXV0bzsKCXBhZGRpbmc6IDIwcHggMjBweDsKfQoKLyogTWV0YWRhdGEgdGFibGUgKi8KdGFibGUgewoJYm9yZGVyOiAxcHggI2NjYyBzb2xpZDsKCW92ZXJmbG93OiBhdXRvOwoJd2lkdGg6IDEwMCU7CgltYXJnaW46IC4xZW0gYXV0byAuNzVlbTsKCXBhZGRpbmc6IDAuNWVtOwp9Cg=="/>
+		<link rel="stylesheet" type="text/css" media="print" href="data:text/css;base64,Ym9keSB7Cglmb250OiAxMnB0ICJUaW1lcyBOZXcgUm9tYW4iLCBUaW1lcywgR2VvcmdpYSwgc2VyaWY7CgltYXJnaW46IDA7Cgl3aWR0aDogYXV0bzsKfQoKLyogUGFnZSBCcmVha3MgKHBhZ2UtYnJlYWstaW5zaWRlIG9ubHkgcmVjb2duaXplZCBieSBPcGVyYSkgKi8KaDEsIGgyLCBoMywgaDQsIGg1LCBoNiB7CglwYWdlLWJyZWFrLWFmdGVyOiBhdm9pZDsKCXBhZ2UtYnJlYWstaW5zaWRlOiBhdm9pZDsKfQoKdWwsIG9sLCBkbCB7CglwYWdlLWJyZWFrLWluc2lkZTogYXZvaWQ7Cgljb2xvci1hZGp1c3Q6IGV4YWN0Owp9CgpoMiB7Cglmb250LXNpemU6IDEuM2VtOwoJbGluZS1oZWlnaHQ6IDEuM2VtOwp9CgphIHsKCWNvbG9yOiBpbmhlcml0OwoJdGV4dC1kZWNvcmF0aW9uOiBub25lOwp9Cg=="/>
+	</head>
+	<body>
+		<ul class="report combineChildItems">
+			<li id="item_ERHPD5WV" class="item conferencePaper">
+			<h2>A Comparative Study on Machine Learning Algorithms for the Control of a Wall Following Robot</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Conference Paper</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Issam Hammad</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Kamal El-Sankary</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Jason Gu</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>A comparison of the performance of various machine learning models to predict the direction of a wall following robot is presented in this paper. The models were trained using an open-source dataset that contains 24 ultrasound sensors readings and the corresponding direction for each sample. This dataset was captured using SCITOS G5 mobile robot by placing the sensors on the robot waist. In addition to the full format with 24 sensors per record, the dataset has two simplified formats with 4 and 2 input sensor readings per record. Several control models were proposed previously for this dataset using all three dataset formats. In this paper, two primary research contributions are presented. First, presenting machine learning models with accuracies higher than all previously proposed models for this dataset using all three formats. A perfect solution for the 4 and 2 inputs sensors formats is presented using Decision Tree Classifier by achieving a mean accuracy of 100%. On the other hand, a mean accuracy of 99.82% was achieves using the 24 sensor inputs by employing the Gradient Boost Classifier. Second, presenting a comparative study on the performance of different machine learning and deep learning algorithms on this dataset. Therefore, providing an overall insight on the performance of these algorithms for similar sensor fusion problems. All the models in this paper were evaluated using Monte-Carlo cross-validation.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2019-12</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>IEEE Xplore</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://ieeexplore.ieee.org/abstract/document/8961836/figures">https://ieeexplore.ieee.org/abstract/document/8961836/figures</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 12:35:19</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>2995-3000</td>
+					</tr>
+					<tr>
+					<th>Proceedings Title</th>
+						<td>2019 IEEE International Conference on Robotics and Biomimetics (ROBIO)</td>
+					</tr>
+					<tr>
+					<th>Conference Name</th>
+						<td>2019 IEEE International Conference on Robotics and Biomimetics (ROBIO)</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1109/ROBIO49542.2019.8961836">10.1109/ROBIO49542.2019.8961836</a></td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 12:35:19</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 12:35:19</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Accuracy</li>
+					<li>Biological system modeling</li>
+					<li>Decision Tree</li>
+					<li>Decision trees</li>
+					<li>Deep learning</li>
+					<li>Deep Learning</li>
+					<li>Gradient Boost Classifier Machine Learning</li>
+					<li>Hands</li>
+					<li>Machine learning algorithms</li>
+					<li>Mobile Robot</li>
+					<li>Mobile robots</li>
+					<li>Robot Control</li>
+					<li>Robot sensing systems</li>
+					<li>Robots</li>
+					<li>Sensors</li>
+					<li>Wall Following Robot</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_CJGZ5Y6H">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_S9Z8VRIS" class="item journalArticle">
+			<h2>A comprehensive study for robot navigation techniques</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Faiza Gul</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Wan Rahiman</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Syed Sahal Nazli Alhady</td>
+					</tr>
+					<tr>
+						<th class="editor">Editor</th>
+						<td>Kun Chen</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>An intelligent autonomous robot is required in various applications such as space, transportation, industry, and defense. Mobile robots can also perform several tasks like material handling, disaster relief, patrolling, and rescue operation. Therefore, an autonomous robot is required that can travel freely in a static or a dynamic environment. Smooth and safe navigation of mobile robot through cluttered environment from start position to goal position with following safe path and producing optimal path length is the main aim of mobile robot navigation. Regarding this matter, several techniques have been explored by researchers for robot navigation path planning. An effort has been made in this article to study several navigation techniques, which are well suited for the static and dynamic environment and can be implemented for real-time navigation of mobile robot.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2019-01-01</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>Taylor and Francis+NEJM</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://doi.org/10.1080/23311916.2019.1632046">https://doi.org/10.1080/23311916.2019.1632046</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 16:34:52</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>Publisher: Cogent OA
+_eprint: https://doi.org/10.1080/23311916.2019.1632046</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>6</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>1632046</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Cogent Engineering</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1080/23311916.2019.1632046">10.1080/23311916.2019.1632046</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>1</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>null</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 16:34:52</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 16:34:52</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>neural network</li>
+					<li>AGV</li>
+					<li>Artificial intelligence</li>
+					<li>fuzzy logic</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_JGRYYW3C">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_5L9JKQBI" class="item journalArticle">
+			<h2>A Neural Network-Based Navigation Approach for Autonomous Mobile Robot Systems</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Yiyang Chen</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Chuanxin Cheng</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Yueyuan Zhang</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Xinlin Li</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Lining Sun</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>A mobile robot is a futuristic technology that is changing the industry of automobiles as well as boosting the operations of on-demand services and applications. The navigation capability of mobile robots is a crucial task and one of the complex processes that guarantees moving from a starting position to a destination. To prevent any potential incidents or accidents, navigation must focus on the obstacle avoidance issue. This paper considers the navigation scenario of a mobile robot with a finite number of motion types without global environmental information. In addition, appropriate human decisions on motion types were collected in situations involving various obstacle features, and the corresponding environmental information was also recorded with the human decisions to establish a database. Further, an algorithm is proposed to train a neural network model via supervising learning using the collected data to replicate the human decision-making process under the same navigation scenario. The performance of the neural network-based decision-making method was cross-validated using both training and testing data to show an accuracy level close to 90%. In addition, the trained neural network model was installed on a virtual mobile robot within a mobile robot navigation simulator to interact with the environment and to make the decisions, and the results showed the effectiveness and efficacy of the proposed algorithm.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2022/1</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>www.mdpi.com</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.mdpi.com/2076-3417/12/15/7796">https://www.mdpi.com/2076-3417/12/15/7796</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 15:13:25</td>
+					</tr>
+					<tr>
+					<th>Rights</th>
+						<td>http://creativecommons.org/licenses/by/3.0/</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>Publisher: Multidisciplinary Digital Publishing Institute</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>12</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>7796</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Applied Sciences</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.3390/app12157796">10.3390/app12157796</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>15</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>2076-3417</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 15:13:25</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 15:13:25</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>mobile robot navigation</li>
+					<li>neural network</li>
+					<li>obstacle avoidance</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_2XELGEJK">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_TVJJD5IJ" class="item journalArticle">
+			<h2>A novel navigation system for an autonomous mobile robot in an uncertain environment</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Meng-Yuan Chen</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Yong-Jian Wu</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Hongmei He</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>In this paper, we developed a new navigation system, called ATCM, which detects obstacles in a sliding window with an adaptive threshold clustering algorithm, classifies the detected obstacles with a decision tree, heuristically predicts potential collision and finds optimal path with a simplified Morphin algorithm. This system has the merits of optimal free-collision path, small memory size and less computing complexity, compared with the state of the arts in robot navigation. The modular design of 6-steps navigation provides a holistic methodology to implement and verify the performance of a robot’s navigation system. The experiments on simulation and a physical robot for the eight scenarios demonstrate that the robot can effectively and efficiently avoid potential collisions with any static or dynamic obstacles in its surrounding environment. Compared with the particle swarm optimisation, the dynamic window approach and the traditional Morphin algorithm for the autonomous navigation of a mobile robot in a static environment, ATCM achieved the shortest path with higher efficiency.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2022/03</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>Cambridge University Press</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.cambridge.org/core/journals/robotica/article/abs/novel-navigation-system-for-an-autonomous-mobile-robot-in-an-uncertain-environment/F5CDA8EFFDA3822B62F8C42483D02920">https://www.cambridge.org/core/journals/robotica/article/abs/novel-navigation-system-for-an-autonomous-mobile-robot-in-an-uncertain-environment/F5CDA8EFFDA3822B62F8C42483D02920</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 14:57:18</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>40</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>421-446</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Robotica</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1017/S0263574721000497">10.1017/S0263574721000497</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>3</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>0263-5747, 1469-8668</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 14:57:18</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 14:57:18</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>adaptive threshold clustering</li>
+					<li>collision prediction</li>
+					<li>Morphin path planning</li>
+					<li>obstacle recognition</li>
+					<li>sliding window</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_VJL4VNJQ">Submitted Version					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_A5C3UNZN" class="item journalArticle">
+			<h2>A systematic review on recent advances in autonomous mobile robot navigation</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Anbalagan Loganathan</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Nur Syazreen Ahmad</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Recent years have seen a dramatic rise in the popularity of autonomous mobile robots (AMRs) due to their practicality and potential uses in the modern world. Path planning is among the most important tasks in AMR navigation since it demands the robot to identify the best route based on desired performance criteria such as safety margin, shortest time, and energy consumption. The complexity of the problem can however become intractable when challenging scenarios are considered, which include navigation in a dynamic environment and solving multi-objective optimizations. Various classical and heuristic techniques have been proposed by researchers to mitigate such issues. The purpose of this paper is to provide a comprehensive and up-to-date literature review of the path planning strategies that have received a considerable attention over the past decade. A systematic analysis of the strengths, shortcomings, and scope of each method is presented. The trends as well as challenges in practical implementation of the strategies are also discussed at the end of this paper. The outcome of this survey provides useful guidance for future research into creating new strategies that can enhance the autonomy level of AMRs while preserving their robustness against unforeseen circumstances in practice.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2023-04-01</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>ScienceDirect</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.sciencedirect.com/science/article/pii/S2215098623000204">https://www.sciencedirect.com/science/article/pii/S2215098623000204</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 16:06:11</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>40</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>101343</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Engineering Science and Technology, an International Journal</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1016/j.jestch.2023.101343">10.1016/j.jestch.2023.101343</a></td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>Engineering Science and Technology, an International Journal</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>2215-0986</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 16:06:11</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 16:06:11</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Autonomous mobile robot</li>
+					<li>Dynamic environment</li>
+					<li>Heuristic</li>
+					<li>Navigation</li>
+					<li>Path planning</li>
+					<li>Systematic review</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_MGPM6B25">ScienceDirect Full Text PDF					</li>
+					<li id="item_7BHHE9FW">ScienceDirect Snapshot					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_SR6WST6Y" class="item journalArticle">
+			<h2>Comparative study of neural networks in path planning for catering robots</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>H. Bharadwaj</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Vinodh Kumar E</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Neural Networks (NN) have been the forefront of growth in recent years due to their variety, the opportunities they provide and most importantly their dynamic nature. A control system for catering robots for path planning is proposed with the help of neural networks as a comparative study. Various parameters such as training time, performance of the network, forecasted distance are considered after iterating to obtain the optimal dataset using Probabilistic Roadmap (PRM) algorithm. Approximately 36% improvement in forecasted distance was obtained using neural networks when compared to the traditional PRM algorithm.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2018</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>DOI.org (Crossref)</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://linkinghub.elsevier.com/retrieve/pii/S1877050918309967">https://linkinghub.elsevier.com/retrieve/pii/S1877050918309967</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 16:41:13</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>133</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>417-423</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Procedia Computer Science</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1016/j.procs.2018.07.051">10.1016/j.procs.2018.07.051</a></td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>Procedia Computer Science</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>18770509</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 16:41:13</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 16:41:13</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_LAT9KJ7W">PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_UCHSX8MZ" class="item conferencePaper">
+			<h2>Improving Decision-Making-Process for Robot Navigation Under Uncertainty:</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Conference Paper</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Mohamed Khedher</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Mallek Mziou</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Makhlouf Hadji</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Designing an autonomous system is a challenging task nowadays, and this is mainly due to two challenges such as conceiving a reliable system in terms of decisions accuracy (performance) and guaranteeing the robustness of the system to noisy inputs. A system is called efﬁcient, if it is simultaneously reliable and robust. In this paper, we consider robot navigation under uncertain environments in which robot sensors may generate disturbed measures affecting the robot decisions. We aim to propose an efﬁcient decision-making model, based on Deep Neural Network (DNN), for robot navigation. Hence, we propose an adversarial training step based on data augmentation to improve robot decisions under uncertain environment. Our contribution is based on investigating data augmentation which is based on uncertainty noise to improve the robustness and performance of the decision model. We also focus on two metrics, Efﬁciency and Pareto Front, combining robustness and performance to select the best data augmentation rate. In the experiment stage, our approach is validated on a public robotic data-set.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2021</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Short Title</th>
+						<td>Improving Decision-Making-Process for Robot Navigation Under Uncertainty</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>DOI.org (Crossref)</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0010323311051113">https://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220/0010323311051113</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 15:14:21</td>
+					</tr>
+					<tr>
+					<th>Place</th>
+						<td>Online Streaming, --- Select a Country ---</td>
+					</tr>
+					<tr>
+					<th>Publisher</th>
+						<td>SCITEPRESS - Science and Technology Publications</td>
+					</tr>
+					<tr>
+					<th>ISBN</th>
+						<td>978-989-758-484-8</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>1105-1113</td>
+					</tr>
+					<tr>
+					<th>Proceedings Title</th>
+						<td>Proceedings of the 13th International Conference on Agents and Artificial Intelligence</td>
+					</tr>
+					<tr>
+					<th>Conference Name</th>
+						<td>13th International Conference on Agents and Artificial Intelligence</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.5220/0010323311051113">10.5220/0010323311051113</a></td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 15:14:21</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 15:14:21</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_GV64XNIH">PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_EN6SM5LM" class="item journalArticle">
+			<h2>Map Construction and Path Planning Method for Mobile Robots Based on Collision Probability Model</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Jingwen Li</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Wenkang Tang</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Dan Zhang</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Dayong Fan</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Jianwu Jiang</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Yanling Lu</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>A map construction method based on a collision probability model and an improved A* algorithm is proposed to address the issues of insufficient security in mobile robot map construction and path planning in complex environments. The method is based on modeling the asymmetry of paths, which complicates problem solving. Firstly, this article constructs a collision probability function model, and based on this model it is fused with the obstacle grid map, which is based on the grid method, to draw a collision probability grid map (CPGM) containing collision probability information. Secondly, incorporating the collision probability values from the CPGM into the actual cost function of the traditional A* algorithm improves the security of path planning in complex environments. The experimental results show that the improved A* algorithm decreases the percentage of dangerous nodes in complex environments by 69.23%, shortens the path planning length by 19.52%, reduces the search time by 16.8%, and reduces the number of turns by 46.67%. Therefore, the method in this paper solves the problem of traditional grid maps lacking security information and can plan a path with higher security and which is smoother, improving the security and robustness of mobile robot autonomous navigation in complex environments.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2023/10</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>www.mdpi.com</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.mdpi.com/2073-8994/15/10/1891">https://www.mdpi.com/2073-8994/15/10/1891</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 11:40:16</td>
+					</tr>
+					<tr>
+					<th>Rights</th>
+						<td>http://creativecommons.org/licenses/by/3.0/</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>Publisher: Multidisciplinary Digital Publishing Institute</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>15</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>1891</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Symmetry</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.3390/sym15101891">10.3390/sym15101891</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>10</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>2073-8994</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 11:40:16</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 11:40:16</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>A* algorithm</li>
+					<li>collision probability</li>
+					<li>grid map</li>
+					<li>mobile robot</li>
+					<li>path planning</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_G5KHT2N9">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_I7W6IZB4" class="item journalArticle">
+			<h2>Mapless mobile robot navigation at the edge using self-supervised cognitive map learners</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Ioannis Polykretis</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Andreea Danielescu</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Navigation of mobile agents in unknown, unmapped environments is a critical task for achieving general autonomy. Recent advancements in combining Reinforcement Learning with Deep Neural Networks have shown promising results in addressing this challenge. However, the inherent complexity of these approaches, characterized by multi-layer networks and intricate reward objectives, limits their autonomy, increases memory footprint, and complicates adaptation to energy-efficient edge hardware. To overcome these challenges, we propose a brain-inspired method that employs a shallow architecture trained by a local learning rule for self-supervised navigation in uncharted environments. Our approach achieves performance comparable to a state-of-the-art Deep Q Network (DQN) method with respect to goal-reaching accuracy and path length, with a similar (slightly lower) number of parameters, operations, and training iterations. Notably, our self-supervised approach combines novelty-based and random walks to alleviate the need for objective reward definition and enhance agent autonomy. At the same time, the shallow architecture and local learning rule do not call for error backpropagation, decreasing the memory overhead and enabling implementation on edge neuromorphic processors. These results contribute to the potential of embodied neuromorphic agents utilizing minimal resources while effectively handling variability.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2024-05-22</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>English</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>Frontiers</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2024.1372375/full">https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2024.1372375/full</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 16:46:15</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>Publisher: Frontiers</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>11</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Frontiers in Robotics and AI</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.3389/frobt.2024.1372375">10.3389/frobt.2024.1372375</a></td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>Front. Robot. AI</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>2296-9144</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 16:46:15</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 16:46:15</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Autonomous</li>
+					<li>edge</li>
+					<li>Local learning</li>
+					<li>navigation</li>
+					<li>Neuromorphic</li>
+					<li>planning</li>
+					<li>robot</li>
+					<li>Self-supervised</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_F8J2EN72">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_ZBANTTQ2" class="item journalArticle">
+			<h2>Motion planning and control for mobile robot navigation using machine learning: a survey</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Xuesu Xiao</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Bo Liu</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Garrett Warnell</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Peter Stone</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Moving in complex environments is an essential capability of intelligent mobile robots. Decades of research and engineering have been dedicated to developing sophisticated navigation systems to move mobile robots from one point to another. Despite their overall success, a recently emerging research thrust is devoted to developing machine learning techniques to address the same problem, based in large part on the success of deep learning. However, to date, there has not been much direct comparison between the classical and emerging paradigms to this problem. In this article, we survey recent works that apply machine learning for motion planning and control in mobile robot navigation, within the context of classical navigation systems. The surveyed works are classiﬁed into different categories, which delineate the relationship of the learning approaches to classical methods. Based on this classiﬁcation, we identify common challenges and promising future directions.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>06/2022</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Short Title</th>
+						<td>Motion planning and control for mobile robot navigation using machine learning</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>DOI.org (Crossref)</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://link.springer.com/10.1007/s10514-022-10039-8">https://link.springer.com/10.1007/s10514-022-10039-8</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 07:35:51</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>46</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>569-597</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Autonomous Robots</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1007/s10514-022-10039-8">10.1007/s10514-022-10039-8</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>5</td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>Auton Robot</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>0929-5593, 1573-7527</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 07:35:51</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 07:35:51</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_6G9RVB3K">PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_HNZLT39X" class="item journalArticle">
+			<h2>Navigation benchmarking for autonomous mobile robots in hospital environment</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Cristiana Rondoni</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Francesco Scotto di Luzio</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Christian Tamantini</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Nevio Luigi Tagliamonte</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Marcello Chiurazzi</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Gastone Ciuti</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Loredana Zollo</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>The widespread adoption of robotic technologies in healthcare has opened up new perspectives for enhancing accuracy, effectiveness and quality of medical procedures and patients’ care. Special attention has been given to the reliability of robots when operating in environments shared with humans and to the users’ safety, especially in case of mobile platforms able to navigate autonomously. From the analysis of the literature, it emerges that navigation tests carried out in a hospital environment are preliminary and not standardized. This paper aims to overcome the limitations in the assessment of autonomous mobile robots navigating in hospital environments by proposing: (i) a structured benchmarking protocol composed of a set of standardized tests, taking into account conditions with increasing complexity, (ii) a set of quantitative performance metrics. The proposed approach has been used in a realistic setting to assess the performance of two robotic platforms, namely HOSBOT and TIAGo, with different technical features and developed for different applications in a clinical scenario.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2024-08-07</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>www.nature.com</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.nature.com/articles/s41598-024-69040-z">https://www.nature.com/articles/s41598-024-69040-z</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 11:31:52</td>
+					</tr>
+					<tr>
+					<th>Rights</th>
+						<td>2024 The Author(s)</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>Publisher: Nature Publishing Group</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>14</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>18334</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Scientific Reports</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1038/s41598-024-69040-z">10.1038/s41598-024-69040-z</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>1</td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>Sci Rep</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>2045-2322</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 11:31:52</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 11:31:52</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Biomedical engineering</li>
+					<li>Health care</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_ZDF8SGMM">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_7WHFL4JN" class="item journalArticle">
+			<h2>(PDF) The Navigation of Mobile Robot in the Indoor Dynamic Unknown Environment Based on Decision Tree Algorithm</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Li Yangmin</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>PDF | This study proposes an optimized algorithm for the navigation of the mobile robot in the indoor and dynamic unknown environment based on the... | Find, read and cite all the research you need on ResearchGate</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2022-06-20</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>www.researchgate.net</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.researchgate.net/publication/361435635_The_Navigation_of_Mobile_Robot_in_the_Indoor_Dynamic_Unknown_Environment_Based_on_Decision_Tree_Algorithm">https://www.researchgate.net/publication/361435635_The_Navigation_of_Mobile_Robot_in_the_Indoor_Dynamic_Unknown_Environment_Based_on_Decision_Tree_Algorithm</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 15:10:15</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>ResearchGate</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1155/2022/3492175">10.1155/2022/3492175</a></td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 15:10:15</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 17:09:39</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_GLQAY8CG">Full Text PDF					</li>
+					<li id="item_7RB5CX8E">Snapshot					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_TJWHF8ME" class="item webpage">
+			<h2>Pygame Front Page — pygame v2.6.0 documentation</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Web Page</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://www.pygame.org/docs/">https://www.pygame.org/docs/</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 15:53:57</td>
+					</tr>
+					<tr>
+					<th>Website Title</th>
+						<td>Pygame Documentation</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 15:53:57</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 17:15:50</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_5ZM3AQD6">Pygame Front Page — pygame v2.6.0 documentation					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_KZ8A3QKK" class="item conferencePaper">
+			<h2>Real-time re-planning in high-dimensional configuration spaces using sets of homotopic paths</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Conference Paper</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>O. Brock</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>O. Khatib</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Real-time replanning is a prerequisite for motion execution in unpredictably changing environments. This paper presents a framework that allows real-time replanning in high-dimensional configuration spaces. Initially, a planning operation generates a path. The path is augmented by a set of paths homotopic to it. This set is represented implicitly by a volume of free space in the work space. Effectively, this corresponds to delaying part of the planning operation for the homotopic paths until motion execution. During execution reactive control algorithms are used to select a valid path from the set of homotopic paths, using proximity to the environment as a simple and effective heuristic and thereby significantly pruning the search in the configuration space. Experimental results are presented to validate the real-time performance of this framework in high-dimensional configuration spaces.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2000-04</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>IEEE Xplore</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://ieeexplore.ieee.org/abstract/document/844111">https://ieeexplore.ieee.org/abstract/document/844111</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 11:31:05</td>
+					</tr>
+					<tr>
+					<th>Extra</th>
+						<td>ISSN: 1050-4729</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>1</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>550-555 vol.1</td>
+					</tr>
+					<tr>
+					<th>Proceedings Title</th>
+						<td>Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)</td>
+					</tr>
+					<tr>
+					<th>Conference Name</th>
+						<td>2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1109/ROBOT.2000.844111">10.1109/ROBOT.2000.844111</a></td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 11:31:05</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 11:31:05</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Path planning</li>
+					<li>Computational complexity</li>
+					<li>Computer science</li>
+					<li>Delay effects</li>
+					<li>Feedback</li>
+					<li>Motion control</li>
+					<li>Motion planning</li>
+					<li>Optimization methods</li>
+					<li>Orbital robotics</li>
+					<li>Robot motion</li>
+				</ul>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_KS8GL4Y2">Full Text PDF					</li>
+				</ul>
+			</li>
+
+
+			<li id="item_V5YCAJUK" class="item journalArticle">
+			<h2>Survey of Model-Based Reinforcement Learning: Applications on Robotics</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Journal Article</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Athanasios S. Polydoros</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Lazaros Nalpantidis</td>
+					</tr>
+					<tr>
+					<th>Abstract</th>
+						<td>Reinforcement learning is an appealing approach for allowing robots to learn new tasks. Relevant literature reveals a plethora of methods, but at the same time makes clear the lack of implementations for dealing with real life challenges. Current expectations raise the demand for adaptable robots. We argue that, by employing model-based reinforcement learning, the—now limited—adaptability characteristics of robotic systems can be expanded. Also, model-based reinforcement learning exhibits advantages that makes it more applicable to real life use-cases compared to model-free methods. Thus, in this survey, model-based methods that have been applied in robotics are covered. We categorize them based on the derivation of an optimal policy, the definition of the returns function, the type of the transition model and the learned task. Finally, we discuss the applicability of model-based reinforcement learning approaches in new applications, taking into consideration the state of the art in both algorithms and hardware.</td>
+					</tr>
+					<tr>
+					<th>Date</th>
+						<td>2017-05-01</td>
+					</tr>
+					<tr>
+					<th>Language</th>
+						<td>en</td>
+					</tr>
+					<tr>
+					<th>Short Title</th>
+						<td>Survey of Model-Based Reinforcement Learning</td>
+					</tr>
+					<tr>
+					<th>Library Catalogue</th>
+						<td>Springer Link</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://doi.org/10.1007/s10846-017-0468-y">https://doi.org/10.1007/s10846-017-0468-y</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>17/11/2025, 07:35:35</td>
+					</tr>
+					<tr>
+					<th>Volume</th>
+						<td>86</td>
+					</tr>
+					<tr>
+					<th>Pages</th>
+						<td>153-173</td>
+					</tr>
+					<tr>
+					<th>Publication</th>
+						<td>Journal of Intelligent &amp; Robotic Systems</td>
+					</tr>
+					<tr>
+					<th>DOI</th>
+						<td><a href="http://doi.org/10.1007/s10846-017-0468-y">10.1007/s10846-017-0468-y</a></td>
+					</tr>
+					<tr>
+					<th>Issue</th>
+						<td>2</td>
+					</tr>
+					<tr>
+					<th>Journal Abbr</th>
+						<td>J Intell Robot Syst</td>
+					</tr>
+					<tr>
+					<th>ISSN</th>
+						<td>1573-0409</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>17/11/2025, 07:35:35</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>17/11/2025, 07:35:35</td>
+					</tr>
+				</table>
+				<h3 class="tags">Tags:</h3>
+				<ul class="tags">
+					<li>Intelligent robotics</li>
+					<li>Machine learning</li>
+					<li>Model-based reinforcement learning</li>
+					<li>Policy search</li>
+					<li>Reward functions</li>
+					<li>Robot learning</li>
+					<li>Transition models</li>
+				</ul>
+			</li>
+
+
+			<li id="item_JSKXB773" class="item webpage">
+			<h2>Tactics2D: A Reinforcement Learning Environment Library with Generative Scenarios for Driving Decision-making</h2>
+				<table>
+					<tr>
+						<th>Item Type</th>
+						<td>Web Page</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Li Yueyuan</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Zhang Songan</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Jiang Mingyang</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Chen Xingyuan</td>
+					</tr>
+					<tr>
+						<th class="author">Author</th>
+						<td>Yang Ming</td>
+					</tr>
+					<tr>
+					<th>URL</th>
+						<td><a href="https://arxiv.org/html/2311.11058v2">https://arxiv.org/html/2311.11058v2</a></td>
+					</tr>
+					<tr>
+					<th>Accessed</th>
+						<td>09/11/2025, 16:50:53</td>
+					</tr>
+					<tr>
+					<th>Date Added</th>
+						<td>09/11/2025, 16:50:53</td>
+					</tr>
+					<tr>
+					<th>Modified</th>
+						<td>09/11/2025, 16:52:47</td>
+					</tr>
+				</table>
+				<h3 class="attachments">Attachments</h3>
+				<ul class="attachments">
+					<li id="item_T23LCF3A">Tactics2D: A Reinforcement Learning Environment Library with Generative Scenarios for Driving Decision-making					</li>
+				</ul>
+			</li>
+
+		</ul>
+	</body>
+</html>

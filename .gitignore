@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+Simulation/data/logs/
+Simulation/data/BARN_dataset/
+Simulation/.venv/
+.gemini/
+.env
+.idea/
+.vscode/
